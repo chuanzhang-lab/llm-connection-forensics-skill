@@ -1,0 +1,5 @@
+{"hypothesis": "L1 DNS污染：路由器间歇返回假IP", "c2": {
+  "a": {"verdict": "pass", "evidence_ref": ["E2","E3","E4"]},
+  "b": {"verdict": "fail", "evidence_ref": ["E5"], "fail_kind": "邻层独立故障", "adjacent_layer": "L2"},
+  "c": {"verdict": "pass", "evidence_ref": ["E2","E3"]},
+  "d": {"verdict": "pending", "evidence_ref": [], "pending_reason": "未做--resolve隔离复现"}}}

@@ -1,0 +1,5 @@
+{"hypothesis": "L3 header未注入", "c2": {
+  "a": {"verdict": "pending", "evidence_ref": [], "pending_reason": "无抓包环境"},
+  "b": {"verdict": "pass", "evidence_ref": ["E1"]},
+  "c": {"verdict": "pending", "evidence_ref": [], "pending_reason": "未测"},
+  "d": {"verdict": "pass", "evidence_ref": ["E4"]}}}

@@ -1,0 +1,5 @@
+{"hypothesis": "L0锁冲突", "c2": {
+  "a": {"verdict": "pass", "evidence_ref": ["E1"]},
+  "b": {"verdict": "pass", "evidence_ref": ["E2"]},
+  "c": {"verdict": "pass", "evidence_ref": ["E3"]},
+  "d": {"verdict": "pass", "evidence_ref": ["E4"]}}}

@@ -1,0 +1,1 @@
+{"hypothesis": "", "c2": {"a": {"verdict": "pass", "evidence_ref": ["E2"]}, "b": {"verdict": "maybe", "evidence_ref": []}, "c": {"verdict": "fail", "evidence_ref": ["E3"]}}}
